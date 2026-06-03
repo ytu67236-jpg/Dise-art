@@ -1,61 +1,41 @@
 const pilares = [
     { nombre: "Branding y Diseño", icono: "pincel-compas", servicios: [
-      { nombre: "Branding integral", precio: 800000 },{ nombre: "Naming", precio: 350000 },
-      { nombre: "Slogan corporativo", precio: 200000 },{ nombre: "Storytelling de marca", precio: 450000 },
-      { nombre: "Arquitectura de marca", precio: 600000 },{ nombre: "Diseño de logotipo", precio: 500000 },
-      { nombre: "Rediseño de logotipo", precio: 400000 },{ nombre: "Manual de marca", precio: 700000 },
-      { nombre: "Paleta de colores", precio: 150000 },{ nombre: "Tipografías corporativas", precio: 150000 },
-      { nombre: "Iconografía corporativa", precio: 250000 },{ nombre: "Tarjetas de presentación", precio: 100000 },
-      { nombre: "Volantes", precio: 80000 },{ nombre: "Pendones", precio: 120000 },
-      { nombre: "Catálogos", precio: 300000 },{ nombre: "Papelería corporativa", precio: 250000 },
-      { nombre: "Diseño Digital", precio: 500000 }
+      { nombre: "Slogan corporativo", precio: 20000 },{ nombre: "Storytelling de marca", precio: 45000 },
+      { nombre: "Diseño de logotipo", precio: 50000 },
+      { nombre: "Paleta de colores", precio: 15000 },{ nombre: "Tipografías corporativas", precio: 15000 },
+      { nombre: "Iconografía corporativa", precio: 25000 },{ nombre: "Tarjetas de presentación", precio: 10000 },
+      { nombre: "Volantes", precio: 8000 },{ nombre: "Pendones", precio: 12000 },
+      { nombre: "Catálogos", precio: 30000 },{ nombre: "Papelería corporativa", precio: 25000 },
+      { nombre: "Manual de marca", precio: 70000 },
     ]},
     { nombre: "Modelo de Negocio y Estudio de Mercado", icono: "foco-engranaje", servicios: [
-      { nombre: "Investigación de mercado", precio: 1200000 },{ nombre: "Análisis de competencia", precio: 600000 },
-      { nombre: "Estudio de clientes potenciales", precio: 700000 },{ nombre: "Análisis de tendencias", precio: 450000 },
-      { nombre: "Diseño de propuesta de valor", precio: 550000 },{ nombre: "Segmentación de clientes", precio: 400000 },
-      { nombre: "MVP (Producto Mínimo Viable)", precio: 1500000 },{ nombre: "Encuestas", precio: 250000 },
-      { nombre: "Entrevistas", precio: 350000 },{ nombre: "Plan de crecimiento", precio: 800000 },
-      { nombre: "Estrategias de monetización", precio: 900000 }
+      { nombre: "Investigación de mercado", precio: 120000 },{ nombre: "Análisis de competencia", precio: 60000 },
+      { nombre: "Estudio de clientes potenciales", precio: 70000 },{ nombre: "MVP (Producto Mínimo Viable)", precio: 150000 },
+      { nombre: "Encuestas", precio: 25000 },{ nombre: "Entrevistas", precio: 35000 },
     ]},
     { nombre: "Creación y Configuración de Redes Sociales", icono: "redes-grafo", servicios: [
-      { nombre: "Configuración Facebook", precio: 200000 },{ nombre: "Configuración Instagram", precio: 250000 },
-      { nombre: "Configuración TikTok", precio: 250000 },{ nombre: "Configuración LinkedIn", precio: 300000 },
-      { nombre: "Configuración X (Twitter)", precio: 150000 },{ nombre: "Configuración YouTube", precio: 300000 },
-      { nombre: "Biografías profesionales", precio: 180000 },{ nombre: "Enlaces inteligentes", precio: 120000 },
-      { nombre: "Botones de contacto", precio: 100000 },{ nombre: "Meta Business Manager", precio: 350000 },
-      { nombre: "Meta Pixel", precio: 250000 },{ nombre: "Google Business Profile", precio: 200000 },
-      { nombre: "YouTube Studio", precio: 200000 },{ nombre: "TikTok Business", precio: 250000 },
-      { nombre: "LinkedIn Company Page", precio: 280000 },{ nombre: "WhatsApp Business", precio: 150000 },
-      { nombre: "Chatbots", precio: 400000 },{ nombre: "Formularios", precio: 250000 }
+      { nombre: "Configuración Facebook", precio: 20000 },{ nombre: "Configuración Instagram", precio: 25000 },
+      { nombre: "Configuración TikTok", precio: 25000 },{ nombre: "Configuración LinkedIn", precio: 30000 },
+      { nombre: "Configuración X (Twitter)", precio: 15000 },{ nombre: "Configuración YouTube", precio: 30000 },
+      { nombre: "WhatsApp Business", precio: 15000 },{ nombre: "Formularios", precio: 25000 }
     ]},
     { nombre: "Creación de Contenido Digital", icono: "play-chispas", servicios: [
-      { nombre: "Reels (x1)", precio: 120000 },{ nombre: "Shorts (x1)", precio: 120000 },
-      { nombre: "TikToks (x1)", precio: 120000 },{ nombre: "Carruseles (x3)", precio: 180000 },
-      { nombre: "Posts estáticos (x3)", precio: 150000 },{ nombre: "Historias (x5)", precio: 100000 },
-      { nombre: "Edición de video (minuto)", precio: 80000 },{ nombre: "Animaciones IA", precio: 200000 },
-      { nombre: "Videos corporativos", precio: 1200000 },{ nombre: "Videos comerciales", precio: 1500000 },
-      { nombre: "Guiones para videos", precio: 250000 },{ nombre: "Textos para anuncios", precio: 150000 },
-      { nombre: "Artículos de blog", precio: 200000 },{ nombre: "Contenido SEO", precio: 300000 },
-      { nombre: "Email marketing", precio: 350000 }
+      { nombre: "Reels (x1)", precio: 12000 },{ nombre: "Shorts (x1)", precio: 12000 },
+      { nombre: "TikToks (x1)", precio: 12000 },{ nombre: "Carruseles (x3)", precio: 18000 },
+      { nombre: "Historias (x5)", precio: 10000 },
+      { nombre: "Edición de video (minuto)", precio: 8000 },
     ]},
     { nombre: "Marketing Digital", icono: "diana-flecha", servicios: [
-      { nombre: "Meta Ads (gestión mensual)", precio: 900000 },{ nombre: "Instagram Ads", precio: 700000 },
-      { nombre: "Facebook Ads", precio: 700000 },{ nombre: "Google Ads", precio: 1000000 },
-      { nombre: "YouTube Ads", precio: 800000 },{ nombre: "TikTok Ads", precio: 750000 },
-      { nombre: "LinkedIn Ads", precio: 850000 },{ nombre: "SEO (plan mensual)", precio: 1200000 },
-      { nombre: "Embudos de venta", precio: 950000 },{ nombre: "Campañas integrales", precio: 1500000 },
-      { nombre: "Automatizaciones", precio: 800000 },{ nombre: "Analítica e informes", precio: 600000 }
+      { nombre: "Meta Ads (Facebook - Instagram - WhatsApp)", precio: 90000 },{ nombre: "Google Ads", precio: 100000 },
+      { nombre: "YouTube Ads", precio: 80000 },{ nombre: "TikTok Ads", precio: 75000 },
     ]},
     { nombre: "Desarrollo Web Profesional", icono: "code-globo", servicios: [
-      { nombre: "Landing Page", precio: 1000000 },{ nombre: "Sitio corporativo", precio: 2500000 },
-      { nombre: "Blog", precio: 1800000 },{ nombre: "Portafolio", precio: 1500000 },
-      { nombre: "Micrositio", precio: 1200000 },{ nombre: "Tienda virtual", precio: 3500000 },
-      { nombre: "Catálogo online", precio: 2000000 }
+      { nombre: "Landing Page", precio: 100000 },{ nombre: "Página Web corporativo", precio: 250000 },
+      { nombre: "Catálogo online", precio: 200000 },{ nombre: "Tienda virtual", precio: 350000 },
+      
     ]},
-    { nombre: "Data y Bases de Datos", icono: "cilindro-lupa", servicios: [
-      { nombre: "Diseño de base de datos", precio: 1800000 },{ nombre: "Consultoría de datos", precio: 1200000 },
-      { nombre: "Migración de datos", precio: 2000000 },{ nombre: "Dashboard de visualización", precio: 2500000 }
+    { nombre: "Bases de Datos", icono: "cilindro-lupa", servicios: [
+      { nombre: "Contabilidad", precio: 180000 },
     ]}
   ];
 
